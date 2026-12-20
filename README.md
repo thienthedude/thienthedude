@@ -6,7 +6,11 @@
 </p>
 
 <p align="center"><b>Thien The Dude</b> — Nothing New?</p>
-<p align="center"><a href="https://www.youtube.com/@thienthedude"><img src="./assets/links/youtube.svg" alt="YouTube" height="28"></a></p>
+<p align="center"><a href="mailto:Trinhxuanthien1999@gmail.com"><img src="./assets/links/email.svg" alt="Trinhxuanthien1999@gmail.com" height="28"></a> <a href="https://www.youtube.com/@thienthedude"><img src="./assets/links/youtube.svg" alt="YouTube" height="28"></a> <a href="https://discord.com/users/Thien%20the%20Dude#4791"><img src="./assets/links/discord.svg" alt="Discord" height="28"></a> <a href="https://steamcommunity.com/profiles/76561199391884457/"><img src="./assets/links/steam.svg" alt="Steam" height="28"></a></p>
+
+**Previously on @thienthedude…** former man trying to learn coding, like video game a lot like very much
+
+**Next episode:** Try to be better.
 
 #### Character sheet
 
