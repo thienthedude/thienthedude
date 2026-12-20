@@ -1,23 +1,19 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-hero-dark.svg">
-  <img alt="thienthedude: chill learning coder, usually love vibe coding feature. Cinematic title card: a black hole whose accretion disk is drawn from 1,717 contributions, one particle per day." src="./assets/singularity-hero-light.svg" width="100%">
+  <img alt="Trịnh Xuân Thiện: Nothing New. Cinematic title card: a black hole whose accretion disk is drawn from 51 contributions, one particle per day." src="./assets/singularity-hero-light.svg" width="100%">
 </picture>
 </p>
 
-<p align="center"><b>thienthedude</b> · chill learning coder, usually love vibe coding feature</p>
-<p align="center"><a href="mailto:Trinhxuanthien1999@gmail.com"><img src="./assets/links/email.svg" alt="Trinhxuanthien1999@gmail.com" height="28"></a></p>
-
-> **Mission brief.** love video game, want to learn more about coding specially on feature side
->
-> **Current objective.** Try to get better.
+<p align="center"><b>Trịnh Xuân Thiện</b> · Nothing New?</p>
+<p align="center"><a href="https://www.youtube.com/@thienthedude"><img src="./assets/links/youtube.svg" alt="YouTube" height="28"></a></p>
 
 #### Telemetry
 
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-telemetry-dark.svg">
-  <img alt="Mission telemetry for 1999: 12 years on GitHub, 1,717 contributions in the last 12 months, 239 active days, longest streak 13 days, 3,673 stars, 1,830 followers." src="./assets/singularity-telemetry-light.svg" width="100%">
+  <img alt="Mission telemetry for Horizon I: 1 years on GitHub, 51 contributions in the last 12 months, 19 active days, longest streak 3 days, 1 stars, 0 followers." src="./assets/singularity-telemetry-light.svg" width="100%">
 </picture>
 </p>
 
@@ -33,9 +29,14 @@
 
 </details>
 
+#### Flight log
+
+- `MSN-01` **[OSU-beatmap-overlay](https://github.com/thienthedude/OSU-beatmap-overlay)** · quality of life cho ae (Free osu Support feature)  
+  <sub>C# · ★ 1</sub>
+
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-end-dark.svg">
-  <img alt="End of transmission. Never Tell The World Your Dream." src="./assets/singularity-end-light.svg" width="100%">
+  <img alt="End of transmission. See you on the other side." src="./assets/singularity-end-light.svg" width="100%">
 </picture>
 </p>
